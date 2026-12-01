@@ -40,7 +40,9 @@ CNN based on ResNet50 v2 sources from Keras/Tensorflow.
 
 <img width="941" height="508" alt="mlflow_ui" src="https://github.com/user-attachments/assets/2569f75b-c3c0-4603-ac24-67a51f4c6f23" />
 
-### Initial RShiny App
+### Initial RShiny App Deployment with R Posit
+
+https://mcc-21-color-identifier.share.connect.posit.cloud/
 
 <img width="960" height="404" alt="first-app-run" src="https://github.com/user-attachments/assets/f93c31a4-0e50-416c-aa45-bc2b0ab94922" />
 

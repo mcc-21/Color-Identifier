@@ -15,7 +15,6 @@ install.package(dplyr)
 install.package(imager)
 setwd()
 library(reticulate) #package to access python libraries
-use_python("C:/Windows/py.exe", required = T)
 
 
 
@@ -235,7 +234,6 @@ test_y       <- one_hot_encode(test_numeric, 37)
 #reticulate::install_python(version = "3.10") #specific version for keras3
 #keras3::install_keras(version = "3.10")
 # library(reticulate) #package to access python libraries
-# use_python("C:/Windows/py.exe", required = T)
 # library(tensorflow)
 library(keras3)
 #keras3::install_keras()
